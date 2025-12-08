@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: 1.0.1
 message: "If you use this software, please cite it as below."
 type: software
 title: "Dual-Validation Framework for Aging Biomarker Discovery - Reference Implementation"
