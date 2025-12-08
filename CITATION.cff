@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Dual-Validation Framework for Aging Biomarker Discovery - Reference Implementation"
+abstract: >
+  Reference implementation of dual-validation methodology for aging biomarker discovery,
+  integrating statistical and machine learning validation branches to reduce false
+  discovery rates. This implementation demonstrates the core framework described in
+  the associated bioRxiv publication.
+authors:
+  - family-names: "Jamieson"
+    given-names: "Douglas"
+    email: "info@compaiance.com"
+    affiliation: "CompAIance LLC"
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # Update with your actual ORCID
+repository-code: "https://github.com/CompAIance/dual-validation-reference"  # Update with actual URL
+url: "https://github.com/CompAIance/dual-validation-reference"  # Update with actual URL
+license: "Research Use Only"
+keywords:
+  - aging biomarkers
+  - dual-validation
+  - machine learning
+  - statistical validation
+  - reproducibility
+  - longevity
+  - geroscience
+version: 1.0.0
+date-released: 2025-11-10  # Update with actual release date
+references:
+  - type: article
+    authors:
+      - family-names: "Jamieson"
+        given-names: "Douglas"
+    title: "Standardized dual-validation with automated evidence packs for translation-ready aging biomarkers"
+    year: 2025
+    journal: "bioRxiv"
+    doi: "10.1101/XXXXXX"  # Update with actual bioRxiv DOI when published

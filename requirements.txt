@@ -1,0 +1,28 @@
+# Dual-Validation Reference Implementation Dependencies
+# Python >= 3.8 required
+
+# Core scientific computing
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Machine learning
+scikit-learn>=1.0.0
+
+# Visualization (optional, for generating plots)
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Data handling
+openpyxl>=3.0.0  # For Excel file support if needed
+
+# Statistical analysis
+statsmodels>=0.13.0  # For advanced statistical methods
+
+# Note: This reference implementation uses simplified dependencies
+# Production implementations may require additional packages for:
+# - Bayesian optimization (e.g., scikit-optimize, optuna)
+# - Advanced preprocessing (e.g., combat, limma equivalents)
+# - Evidence pack generation (e.g., reportlab for PDFs)
+# - Calibration methods (e.g., netcal)
+# - SHAP values (e.g., shap)
