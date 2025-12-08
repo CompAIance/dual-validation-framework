@@ -24,7 +24,7 @@ keywords:
   - reproducibility
   - longevity
   - geroscience
-version: 1.0.0
+version: 1.0.1
 date-released: 2025-11-10  # Update with actual release date
 references:
   - type: article
