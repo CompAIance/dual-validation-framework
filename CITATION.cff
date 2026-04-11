@@ -1,37 +1,50 @@
-cff-version: 1.0.1
-message: "If you use this software, please cite it as below."
+cff-version: 1.2.0
+message: "If you use this software, please cite both the manuscript and the software itself."
+title: "Dual-Validation Biomarker Discovery Framework"
+abstract: "A reference implementation of the dual-validation framework for aging biomarker discovery with orthogonal feature architecture, achieving 9.06-23.35% false discovery proportions across three operating modes."
 type: software
-title: "Dual-Validation Framework for Aging Biomarker Discovery - Reference Implementation"
-abstract: >
-  Reference implementation of dual-validation methodology for aging biomarker discovery,
-  integrating statistical and machine learning validation branches to reduce false
-  discovery rates. This implementation demonstrates the core framework described in
-  the associated bioRxiv publication.
 authors:
   - family-names: "Jamieson"
     given-names: "Douglas"
-    email: "info@compaiance.com"
     affiliation: "CompAIance LLC"
-    orcid: "https://orcid.org/0000-0000-0000-0000"  # Update with your actual ORCID
-repository-code: "https://github.com/CompAIance/dual-validation-reference"  # Update with actual URL
-url: "https://github.com/CompAIance/dual-validation-reference"  # Update with actual URL
-license: "Research Use Only"
+    email: "compaiancellc@gmail.com"
+repository-code: "https://github.com/CompAIance/dual-validation-framework"
+url: "https://github.com/CompAIance/dual-validation-framework"
+license: "Research Use Only - Non-Commercial"
+version: "1.0.0"
+date-released: "2026-04-11"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.17859441"
+    description: "Zenodo archive"
 keywords:
   - aging biomarkers
-  - dual-validation
   - machine learning
-  - statistical validation
-  - reproducibility
-  - longevity
-  - geroscience
-version: 1.0.1
-date-released: 2025-11-10  # Update with actual release date
+  - false discovery rate
+  - dual validation
+  - computational biology
+  - orthogonal features
+  - cross-validation
+  - longevity research
+preferred-citation:
+  type: article
+  title: "Dual-Validation Biomarker Discovery with Orthogonal Feature Architecture Achieves Sub-25% False Discovery Rates in Aging Research"
+  authors:
+    - family-names: "Jamieson"
+      given-names: "Douglas"
+  journal: "bioRxiv"
+  year: 2026
+  status: "preprint"
 references:
-  - type: article
+  - type: dataset
+    title: "GenAge: The Ageing Gene Database"
     authors:
-      - family-names: "Jamieson"
-        given-names: "Douglas"
-    title: "Standardized dual-validation with automated evidence packs for translation-ready aging biomarkers"
-    year: 2025
-    journal: "bioRxiv"
-    doi: "10.1101/XXXXXX"  # Update with actual bioRxiv DOI when published
+      - family-names: "de Magalhães"
+        given-names: "João Pedro"
+    year: 2009
+  - type: dataset
+    title: "Human Ageing Genomic Resources"
+    authors:
+      - family-names: "Tacutu"
+        given-names: "Robi"
+    year: 2018

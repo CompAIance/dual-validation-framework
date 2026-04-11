@@ -1,102 +1,111 @@
-RESEARCH USE ONLY LICENSE
+RESEARCH USE ONLY - NON-COMMERCIAL LICENSE
 
-Copyright (c) 2025 CompAIance LLC. All rights reserved.
+Copyright (c) 2026 Douglas Jamieson, CompAIance LLC
 
-DEFINITIONS
+TERMS AND CONDITIONS
 
-"Software" refers to the dual-validation reference implementation code, documentation, 
-and associated materials provided in this repository.
+1. GRANT OF LICENSE
 
-"Research Use" means use for academic research, education, scientific reproducibility 
-verification, and concept evaluation for potential collaboration.
+Subject to the terms and conditions of this License, the copyright holder hereby 
+grants you a worldwide, royalty-free, non-exclusive license to use, reproduce, 
+modify, and distribute the Software for academic and non-profit research purposes 
+only.
 
-"Commercial Use" means any use in connection with commercial activities, including 
-but not limited to: (i) use in production systems or services; (ii) use to provide 
-services to third parties for compensation; (iii) integration into commercial products; 
-or (iv) use in clinical decision-making or diagnostics.
+2. PERMITTED USES
 
-LICENSE GRANT
+You may use the Software for:
+- Academic research and education
+- Non-profit organization research
+- Modification and redistribution (with attribution)
+- Integration into non-commercial research pipelines
+- Scholarly publications and presentations
 
-CompAIance LLC hereby grants you a non-exclusive, non-transferable, revocable license 
-to use, modify, and distribute the Software solely for Research Use, subject to the 
-following conditions:
+3. PROHIBITED USES
 
-PERMITTED USES
+You may NOT use the Software for:
+- Commercial purposes without explicit written permission from the copyright holder
+- Clinical decision-making or diagnostic applications
+- Medical device development or deployment
+- Integration into commercial products or services
+- FDA-regulated clinical trials without explicit permission
+- Any application involving patient care or medical diagnosis
 
-1. Academic research and education
-2. Scientific reproducibility verification of published methodology
-3. Evaluation of dual-validation concepts for potential partnership or collaboration
-4. Teaching and training in computational biology or aging research
+4. ATTRIBUTION REQUIREMENTS
 
-RESTRICTIONS
+All uses of the Software must include:
 
-1. You may NOT use the Software for any Commercial Use without a separate licensing 
-   agreement with CompAIance LLC.
+a) Citation of the manuscript:
+   Jamieson, D. (2026). "Dual-Validation Biomarker Discovery with Orthogonal 
+   Feature Architecture Achieves Sub-25% False Discovery Rates in Aging Research." 
+   bioRxiv (preprint).
 
-2. You may NOT use the Software for clinical decision-making, diagnostics, or patient 
-   care without appropriate regulatory approvals and licensing.
+b) Citation of the software:
+   Jamieson, D. (2026). Dual-Validation Framework - Reference Implementation. 
+   Zenodo. DOI: 10.5281/zenodo.17859441
 
-3. You may NOT remove or modify any copyright, patent, trademark, or attribution 
-   notices in the Software.
+c) This license notice in all copies or substantial portions of the Software.
 
-4. You may NOT represent that your use of the Software has been sponsored, approved, 
-   or endorsed by CompAIance LLC unless under a separate written agreement.
+5. DISCLAIMER OF WARRANTY
 
-5. Any distribution or publication of derivative works must:
-   - Clearly identify modifications made to the original Software
-   - Retain this license and all attribution notices
-   - Acknowledge the original source and cite the associated publication
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS 
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE SOFTWARE HAS NOT BEEN VALIDATED 
+FOR CLINICAL USE AND IS INTENDED FOR RESEARCH PURPOSES ONLY.
 
-INTELLECTUAL PROPERTY
+6. LIMITATION OF LIABILITY
 
-The dual-validation methodology is protected by pending U.S. Patent Application(s). 
-This license does not grant any rights under such patent(s) except as expressly 
-stated herein for Research Use.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT 
+OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-ATTRIBUTION
+7. CLINICAL USE PROHIBITION
 
-Any publication, presentation, or distribution using or derived from this Software 
-must cite:
+THE SOFTWARE AND ALL METHODS AND BIOMARKER CANDIDATES REPORTED HEREIN ARE FOR 
+RESEARCH PURPOSES ONLY AND ARE NOT INTENDED FOR CLINICAL DECISION-MAKING. THE 
+SOFTWARE HAS BEEN VALIDATED USING COMPUTATIONAL GROUND TRUTH (MULTI-DATABASE 
+MEMBERSHIP) AND REQUIRES PROSPECTIVE CLINICAL VALIDATION BEFORE ANY CLINICAL 
+APPLICATION.
 
-    Jamieson D. Standardized dual-validation with automated evidence packs for 
-    translation-ready aging biomarkers. bioRxiv. 2025.
+8. COMMERCIAL LICENSE
 
-DISCLAIMER OF WARRANTIES
+For commercial use, clinical applications, or use in FDA-regulated contexts, please 
+contact:
 
-THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
-INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A 
-PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL COMPAIANCE LLC BE LIABLE 
-FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
-
-LIMITATION OF LIABILITY
-
-IN NO EVENT SHALL COMPAIANCE LLC BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING IN ANY WAY OUT OF THE USE OF 
-THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-TERMINATION
-
-This license is effective until terminated. Your rights under this license will 
-terminate automatically without notice if you fail to comply with any of its terms. 
-Upon termination, you must cease all use of the Software and destroy all copies.
-
-COMMERCIAL LICENSING
-
-For Commercial Use licensing inquiries, including:
-- Pharmaceutical partnership licensing
-- Technology platform integration
-- Clinical translation applications
-- Custom implementation development
-
-Contact: info@compaiance.com
+Douglas Jamieson, BS, MS, MBA
 CompAIance LLC
-College Park, Maryland, USA
+Email: compaiancellc@gmail.com
 
-GOVERNING LAW
+9. MODIFICATIONS AND DERIVATIVE WORKS
 
-This license shall be governed by the laws of the State of Maryland, United States, 
-without regard to its conflict of law provisions.
+You may create modifications and derivative works of the Software, provided that:
+- You clearly identify your modifications
+- You include this license notice
+- You attribute the original Software to the copyright holder
+- You do not use modifications for prohibited purposes (commercial, clinical)
+
+10. TERMINATION
+
+This License is effective until terminated. Your rights under this License will 
+terminate automatically without notice if you fail to comply with any term(s) of 
+this License.
+
+11. GOVERNING LAW
+
+This License shall be governed by the laws of the United States and the State of 
+Washington, without regard to conflict of law principles.
+
+12. SEVERABILITY
+
+If any provision of this License is held to be unenforceable or invalid, such 
+provision shall be modified to the extent necessary to make it enforceable and 
+valid, and the remaining provisions shall remain in full force and effect.
 
 ---
 
-Last updated: November 2025
+END OF LICENSE
+
+For questions about this license or to request commercial licensing, please contact:
+compaiancellc@gmail.com
+
+Version: 1.0
+Date: April 11, 2026
