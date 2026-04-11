@@ -1,18 +1,6 @@
-DATA AVAILABILITY STATEMENT - FOR MANUSCRIPT
-
-Replace the current "Data availability" section in your manuscript with:
-
----
-
-Data availability
-
-Source aging biomarker data were obtained from publicly available databases: GenAge Human Aging Database (https://genomics.senescence.info/genes/), GenDR dietary restriction experiments (https://genomics.senescence.info/diet/), Human Ageing Genomic Resources longevity-associated genes (https://genomics.senescence.info/), and aging expression signatures from published literature as cited. All source databases are freely accessible without restrictions.
-
-A reference implementation of the dual-validation framework demonstrating the core methodology is available at GitHub (https://github.com/CompAIance/dual-validation-reference) with archived version deposited at Zenodo (DOI: 10.5281/zenodo.17859441). This reference implementation uses simplified parameters for pedagogical clarity and reproducibility verification. The repository includes complete documentation, example workflows, and synthetic data generation for demonstration purposes.
-
-Processed datasets integrating multiple aging databases and production-optimized implementations with systematically tuned hyperparameters are available upon reasonable request to the corresponding author (info@compaiance.com) and through partnership arrangements for collaborative research.
-
-All methods and results reported are for research purposes only and not intended for clinical decision-making.
-
-The reference implementation demonstrates dual-validation methodology using equal branch weights (wstat=0.5, wml=0.5). Systematic Bayesian optimization procedures for branch weight tuning and automated evidence pack generation capabilities are described in the manuscript 
-and will be included in Release 1 (R1) scheduled for January 2026, with code to be released upon completion of validation studies.
+Source aging biomarker data were obtained from publicly available databases: GenAge, GenDR, HAGR, CellAge, DrugAge, LongevityMap, and ITP. Orthogonal biological features were derived from STRING (protein–protein interaction networks), gnomAD (constraint metrics), and GTEx V8 (expression profiles).
+A reference implementation of the dual-validation framework, including code, configuration files, and representative outputs, is available at:
+https://github.com/CompAIance/dual-validation-framework
+An archived version is available via Zenodo:
+DOI: 10.5281/zenodo.17859441
+All methods and biomarker candidates reported herein are for research purposes only and are not intended for clinical decision-making.
