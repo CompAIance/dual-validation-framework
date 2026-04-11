@@ -1,10 +1,6 @@
 # Dual-Validation Biomarker Discovery Framework
 
-**Reference Implementation for Manuscript #2**
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17859441.svg)](https://doi.org/10.5281/zenodo.17859441)
-
----
 
 ## Overview
 
