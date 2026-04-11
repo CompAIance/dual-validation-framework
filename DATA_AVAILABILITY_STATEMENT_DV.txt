@@ -1,6 +1,0 @@
-Source aging biomarker data were obtained from publicly available databases: GenAge, GenDR, HAGR, CellAge, DrugAge, LongevityMap, and ITP. Orthogonal biological features were derived from STRING (protein–protein interaction networks), gnomAD (constraint metrics), and GTEx V8 (expression profiles).
-A reference implementation of the dual-validation framework, including code, configuration files, and representative outputs, is available at:
-https://github.com/CompAIance/dual-validation-framework
-An archived version is available via Zenodo:
-DOI: 10.5281/zenodo.17859441
-All methods and biomarker candidates reported herein are for research purposes only and are not intended for clinical decision-making.
